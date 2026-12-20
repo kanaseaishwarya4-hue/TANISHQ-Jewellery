@@ -1,0 +1,8 @@
+config.php
+config.inc.php
+db_test.php
+test-db.php
+sessions/
+phpmyadmin/
+.env
+*.log
